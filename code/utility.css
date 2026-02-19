@@ -4,11 +4,51 @@
     box-sizing: border-box;
     font-family:Arial, Helvetica, sans-serif;
 } 
+
+:root{
+  --red:red;
+}
+
+
+
 .end-line{
     border-top: 1px solid  rgba(208, 200, 200, 0.482);
 }
 /* hover */
+.bg-danger:hover{
+  background-color:rgb(255, 77, 77);
+}
+.red:hover{
+  background-color: red;
+  color: white;
+}
+nav a:hover{
+  border: 1px solid rgba(156, 143, 143, 0.851);
+  color: red;
+}
 
+/* ================animations================== */
+img[src$="assets/img/footer1.png"]{
+  transition: 41s;
+   animation:rotate 2s linear 6s infinite reverse ;
+}
+img[src$="assets/img/footer2.png"]{
+  transition: 41s;
+   animation:rotate 2s linear 6s infinite normal ;
+}
+@keyframes rotate{
+  0%{
+    rotate: 90deg;
+    transform: translateY(50px);
+  }
+  100%{
+    rotate: -110deg;
+  }
+   
+}
+.dark:hover header{
+  background-color: black;
+}
 /* ================= RESET ================= */
 *{
     margin: 0;
@@ -62,7 +102,7 @@
 .p14-Y{padding-top:14px; padding-bottom: 14px;}
 .p30-X{padding-left:30px; padding-right: 30px;}
 .p20-X{padding-left: 20px; padding-right: 20px;}
-.p36-Y{padding-top:36px; padding-bottom: 36;}
+.p36-Y{padding-top:36px; padding-bottom: 36px;}
 
 /* ================= TEXT ================= */
 .text-center{text-align:center;}
@@ -278,3 +318,5 @@
   }
 
 }
+
+
